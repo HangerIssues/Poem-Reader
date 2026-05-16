@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PoemReader")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+12a6cb3761ab8f06ddae82bc20c7fc07f260d913")]
 [assembly: System.Reflection.AssemblyProductAttribute("PoemReader")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PoemReader")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

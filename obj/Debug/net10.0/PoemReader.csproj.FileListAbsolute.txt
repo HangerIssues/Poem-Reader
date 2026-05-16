@@ -1,0 +1,15 @@
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\bin\Debug\net10.0\PoemReader.exe
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\bin\Debug\net10.0\PoemReader.deps.json
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\bin\Debug\net10.0\PoemReader.runtimeconfig.json
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\bin\Debug\net10.0\PoemReader.dll
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\bin\Debug\net10.0\PoemReader.pdb
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\PoemReader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\PoemReader.AssemblyInfoInputs.cache
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\PoemReader.AssemblyInfo.cs
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\PoemReader.csproj.CoreCompileInputs.cache
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\PoemReader.sourcelink.json
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\PoemReader.dll
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\refint\PoemReader.dll
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\PoemReader.pdb
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\PoemReader.genruntimeconfig.cache
+C:\Users\jakes\Projects\CsharpProjects\PoemReader\obj\Debug\net10.0\ref\PoemReader.dll
